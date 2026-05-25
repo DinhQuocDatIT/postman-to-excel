@@ -42,7 +42,6 @@ body {
 }
 
 .app-card {
-  width: 100%;
   max-width: 700px;
   background-color: var(--bg-card);
   padding: 30px;
@@ -452,4 +451,165 @@ body {
   background: #f1f5f9;
   color: #94a3b8;
   cursor: not-allowed;
+}
+/* Thêm vào cuối file App.css */
+
+/* Report Type Selector Styles */
+.report-type-selector {
+  margin: 20px 0;
+  padding: 16px;
+   background: #9274c2;
+  border-radius: 12px;
+  color: white;
+}
+
+.selector-title {
+  font-size: 14px;
+  margin: 0 0 12px 0;
+  font-weight: 600;
+  opacity: 0.95;
+}
+
+.selector-options {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.selector-btn {
+  flex: 1;
+  min-width: 200px;
+  padding: 16px 20px;
+  background: white;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.3s ease;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.selector-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.selector-btn.active {
+  color:#22849c; ;
+  border-color: #5db7ce;
+  background: #edfbff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.selector-desc {
+  font-size: 12px;
+  font-weight: normal;
+  color: #666;
+}
+
+.selector-btn.active .selector-desc {
+  color: #764ba2;
+}
+
+/* Report Container */
+.report-container {
+  margin-top: 20px;
+}
+
+/* Coming Soon Banner */
+.coming-soon-banner {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 20px;
+  text-align: center;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+.coming-soon-content {
+  color: white;
+}
+
+.coming-soon-icon {
+  font-size: 48px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.coming-soon-content h3 {
+  margin: 0 0 8px 0;
+  font-size: 20px;
+}
+
+.coming-soon-content p {
+  margin: 4px 0;
+  font-size: 14px;
+  opacity: 0.95;
+}
+
+.coming-soon-note {
+  font-size: 12px;
+  font-style: italic;
+  margin-top: 12px !important;
+  opacity: 0.8 !important;
+}
+
+/* Method Badge Colors */
+.method-post {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+.method-get {
+  background-color: #d1fae5;
+  color: #047857;
+}
+.method-put {
+  background-color: #dbeafe;
+  color: #1d4ed8;
+}
+.method-delete {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+.method-patch {
+  background-color: #ede9fe;
+  color: #6d28d9;
+}
+.method-default {
+  background-color: #f1f5f9;
+  color: #475569;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .selector-options {
+    flex-direction: column;
+  }
+  
+  .selector-btn {
+    min-width: auto;
+  }
+  
+  .dashboard-layout {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .stats-list {
+    width: 100%;
+  }
 }
